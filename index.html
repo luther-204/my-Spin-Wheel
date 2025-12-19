@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>วงล้อเลือกสุ่ม</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="p.css">
+</head>
+<body>
+    <div class="container">
+        <h2>🎡 วงล้อเลือกสุ่ม</h2>
+        <div class="wheel-box">
+            <canvas id="wheelCanvas" width="400" height="400"></canvas>
+            <div id="spinBtn">SPIN</div>
+            <div class="arrow-indicator">▼</div>
+        </div>
+        <div class="input-section">
+            <input type="text" id="optionInput" placeholder="พิมพ์ตัวเลือกแล้ว Enter...">
+            <button id="addOptionBtn">เพิ่ม</button>
+        </div>
+        <div id="optionsList" class="options-list"></div>
+        <p id="resultText">ลุ้นผลลัพธ์ที่นี่!</p>
+        <button id="resetBtn" style="margin-top:10px; opacity:0.6;">ล้างทั้งหมด</button>
+    </div>
+    <script src="p.js"></script>
+</body>
+</html>

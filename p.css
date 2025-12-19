@@ -1,0 +1,84 @@
+body {
+    background: #1e1e2e;
+    color: #cdd6f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Kanit', sans-serif;
+}
+
+.container { text-align: center; }
+
+.wheel-box {
+    position: relative;
+    width: 400px;
+    height: 400px;
+    margin: 20px auto;
+}
+
+#wheelCanvas {
+    border-radius: 50%;
+    background: #313244;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* ลบขีดที่ปุ่ม SPIN */
+#spinBtn {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    width: 65px; height: 65px;
+    background: #f5c2e7;
+    color: #11111b;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-weight: bold;
+    z-index: 10;
+    outline: none;
+    -webkit-tap-highlight-color: transparent;
+    user-select: none;
+}
+
+#spinBtn:active { transform: translate(-50%, -50%) scale(0.9); }
+
+.arrow-indicator {
+    position: absolute;
+    top: -15px; left: 50%;
+    transform: translateX(-50%);
+    font-size: 35px;
+    color: #fab387;
+    z-index: 20;
+}
+
+.input-section { margin-top: 20px; display: flex; gap: 8px; justify-content: center; }
+
+#optionInput {
+    padding: 10px;
+    border-radius: 8px;
+    border: 2px solid #45475a;
+    background: #313244;
+    color: white;
+    outline: none;
+}
+
+.options-list {
+    margin-top: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+}
+
+.option-item {
+    background: #45475a;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.85rem;
+}
+
+.delete-btn { color: #eba0ac; border: none; background: none; cursor: pointer; margin-left: 5px; }
